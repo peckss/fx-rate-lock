@@ -1,0 +1,65 @@
+event_study.py results, run 2026-12-03 23:09
+
+Daily series: 5pm ET closes, 2024-02-19 to 2026-12-03 (723 days)
+Normal volatility: 60 trading days ending 6 days before each event
+Positive = USD/KRW up = won weaker. z = move / normal volatility over the same horizon.
+
+Events
+  day 0      event                                  day 0      z  days 0-5      z  days 0-20      z  vol after/before
+  2024-11-06 Trump wins US election                +1.66%   +3.0    +1.98%   +1.5     +2.43%   +1.0             1.05x
+  2024-12-03 Martial law declared                  +0.60%   +1.1    +1.99%   +1.5     +4.91%   +1.9             0.73x
+  2024-12-16 Yoon impeached by parliament          +0.19%   +0.3    +1.20%   +0.9     +1.67%   +0.6             0.93x
+  2025-04-02 Liberation Day tariffs                -0.46%   -1.0    -1.66%   -1.4     -3.20%   -1.4             2.02x
+  2025-04-04 Court removes Yoon                    +0.55%   +1.1    -2.23%   -1.9     -3.70%   -1.7             2.33x
+  2025-04-09 90-day tariff pause                   -2.73%   -5.7    -5.01%   -4.3     -6.14%   -2.8             2.19x
+  2025-05-02 Taiwan dollar surge                   -2.62%   -3.9    -2.79%   -1.7     -4.20%   -1.4             1.32x
+  2025-05-14 US-Korea currency talks reported      -0.61%   -0.8    -3.02%   -1.6     -4.41%   -1.2             0.92x
+  2025-06-03 Lee Jae-myung elected                 +0.12%   +0.1    -0.74%   -0.4     -1.45%   -0.4             0.84x
+  2025-07-07 25% tariff letter to Korea            +0.95%   +1.0    +1.46%   +0.7     +1.68%   +0.4             0.40x
+  2025-07-31 US-Korea trade deal (15%)             -0.05%   -0.1    -0.66%   -0.4     -0.28%   -0.1             0.57x
+  2025-12-24 FX authorities' verbal intervention   -2.32%   -5.4    -2.70%   -2.6     -1.02%   -0.5             1.03x
+  2026-03-02 US-Israel strikes on Iran             +1.01%   +1.8    +1.53%   +1.1     +5.28%   +2.1             1.72x
+
+By type of event (average move; z combines all events in the group)
+  category                          n    day 0      z  days 0-5      z  days 0-20      z
+  US trade policy: escalation       3   +0.72%   +1.8    +0.60%   +0.6     +0.30%   +0.2
+  Korean politics                   4   +0.36%   +1.2    +0.06%   +0.1     +0.36%   +0.2
+  US trade policy: de-escalation    2   -1.39%   -3.1    -2.84%   -2.6     -3.21%   -1.5
+  Currency and FX policy            3   -1.85%   -5.0    -2.84%   -3.1     -3.21%   -1.9
+  Geopolitics                       1   +1.01%   +1.8    +1.53%   +1.1     +5.28%   +2.1
+
+Volatility and the value of the free lock (simulation model, 6-day lock, 3 checks/day)
+  event                               vol before  vol after  lock value before    after
+  Trump wins US election                    8.7%       9.2%           150 bps     158 bps
+  Martial law declared                      8.8%       6.4%           151 bps     110 bps
+  Yoon impeached by parliament              9.0%       8.4%           154 bps     144 bps
+  Liberation Day tariffs                    7.7%      15.6%           132 bps     267 bps
+  Court removes Yoon                        7.7%      17.9%           132 bps     307 bps
+  90-day tariff pause                       7.6%      16.7%           131 bps     286 bps
+  Taiwan dollar surge                      10.6%      13.9%           181 bps     239 bps
+  US-Korea currency talks reported         12.2%      11.3%           210 bps     195 bps
+  Lee Jae-myung elected                    13.6%      11.4%           234 bps     196 bps
+  25% tariff letter to Korea               14.4%       5.7%           248 bps      99 bps
+  US-Korea trade deal (15%)                12.2%       7.0%           209 bps     120 bps
+  FX authorities' verbal intervention       6.8%       7.0%           117 bps     121 bps
+  US-Israel strikes on Iran                 8.8%      15.1%           152 bps     260 bps
+
+Largest standardized daily moves in the sample
+  date           move      z     rate  event in the list
+  2024-08-19   -1.30%   -3.0   1331.6  —
+  2024-08-23   -1.34%   -3.0   1323.4  —
+  2024-09-26   -1.60%   -3.3   1312.4  —
+  2024-11-06   +1.66%   +3.0   1400.3  Trump wins US election
+  2025-04-09   -2.73%   -5.8   1445.8  90-day tariff pause
+  2025-04-11   -2.35%   -4.9   1418.6  —
+  2025-05-02   -2.62%   -3.9   1397.9  Taiwan dollar surge
+  2025-11-14   -1.47%   -3.7   1449.1  —
+  2025-12-24   -2.32%   -5.4   1445.9  FX authorities' verbal intervention
+  2026-02-02   +1.57%   +2.9   1454.4  —
+  2026-03-03   +1.79%   +3.3   1480.1  US-Israel strikes on Iran (next day)
+  2026-11-09   -1.73%   -3.0   1340.3  —
+
+saved event_study.png
+saved event_study_martial_law.png
+saved event_study_events.csv
+saved event_study_results.txt
