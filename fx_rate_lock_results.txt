@@ -1,0 +1,37 @@
+fx_rate_lock.py results, run 2026-12-03 21:44
+
+σ=10.4%  μ=+0%  window=21 trading days  checks/day=3  lock=6 calendar days (= 4.29 trading days = 12 checks)
+DP expected cost / S0 = 0.982147  -> 178.5 bps below S0
+  policy                                mean bps     std  P(≤ due)
+  Pay immediately                           -7.5   300.5     49.6%
+  Pay on due date (benchmark)                0.0     0.0    100.0%
+  Pay when first lock expires              136.2   247.8     72.6%
+  Keep rolling, pay on due date             64.9    67.8    100.0%
+  Optimal pay-or-wait (DP)                 175.0   195.3     88.2%
+  No-expiry lookback (upper bound)         213.0   174.3    100.0%
+
+Pay cutoff for an EXPIRING lock (pay if lock is at least this far below market)
+  20 trading days left:    178 bps
+  15 trading days left:    160 bps
+  10 trading days left:    136 bps
+   5 trading days left:     96 bps
+   3 trading days left:     71 bps
+   2 trading days left:     55 bps
+   1 trading days left:     35 bps
+
+Mean savings vs paying on due date (bps), optimal policy | no-expiry upper bound
+  lock\σ                8.0%           10.4%           14.0%
+    2 days     99.1 | 164.6   127.6 | 212.6   169.3 | 283.4
+    4 days    122.8 | 164.6   158.3 | 212.6   210.6 | 283.4
+    6 days    135.3 | 164.6   174.5 | 212.6   232.2 | 283.4
+    8 days    145.0 | 164.6   187.2 | 212.6   249.2 | 283.4
+
+Mean savings vs paying on due date (bps) by checks per day: optimal | no-expiry upper bound
+   1 checks/day:   158.9 |  197.9
+   2 checks/day:   168.6 |  207.8
+   3 checks/day:   174.5 |  213.0
+   6 checks/day:   183.2 |  219.6
+  12 checks/day:   186.9 |  223.3
+
+saved fx_rate_lock.png
+saved fx_rate_lock_results.txt

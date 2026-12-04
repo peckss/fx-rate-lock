@@ -1,0 +1,75 @@
+compare_payments.py public summary, run 2026-12-03
+
+Payment months analyzed: 21 (lump-sum month reported separately: 2024-12-05)
+Monthly installments compared with the strategy: 19 (payments due 2024-06-05 to 2026-11-05)
+Strategy settings: checks at (9, 15, 21) US Eastern, 6-day lock
+Payment amounts are not included in this report.
+
+Average saving vs paying at the due-date price (Yahoo rates, before platform spread)
+                                               mean bps
+  Me (actual decisions)                            55.6
+  Optimal pay-or-wait (DP)                         60.9
+  Pay when first lock expires                      25.9
+  Keep rolling, pay on due date                    34.4
+  Pay immediately                                 -74.3
+  Best rate at check times (no-expiry bound)       98.3
+  Lowest price traded in window (ceiling)         126.6
+
+Share of the optimal strategy's savings I captured: 91%
+Share of the lowest price traded in the window I captured: 44%
+Months I did at least as well as the optimal strategy: 53%
+Months I did at least as well as paying on the due date: 84%
+Months I beat the best rate at the strategy's check times: 6
+
+Platform spread/fees over the Yahoo rate, 21 payments: mean 238.0 bps, median 247.8, range 148.7 to 298.2
+
+Behavior: 1.9 initiations and 1.0 cancellations per month on average; paid 3.4 days before the deadline on average
+Re-locks at a worse rate while the previous lock was still valid: 0
+
+Month by month (bps saved vs due-date price)
+  due         my rate due rate      me  optimal  expiry chk best  lowest
+  2024-06-05  1370.48   1373.7    23.6    188.2   144.5    188.2   227.9
+  2024-07-05  1390.17   1380.2   -71.9     17.9    17.9     17.9    34.2
+  2024-08-05  1369.42   1357.2   -90.3      2.9  -102.9      2.9    24.0
+  2024-09-05  1330.99   1331.0     0.2     67.8    67.8     67.8   105.6
+  2024-10-05  1308.28   1334.4   195.8    137.7    47.9    203.4   236.9
+  2025-06-05  1355.51   1361.1    41.0    -97.8   -97.8     48.9    78.5
+  2025-07-05  1353.47   1357.1    26.7     17.6    17.6     17.6    45.8
+  2025-08-05  1379.78   1383.6    27.5     -3.1   140.3    140.3   163.4
+  2025-09-05  1388.78   1392.1    23.6     54.5    92.0     92.0   124.1
+  2025-11-05  1429.88   1439.8    69.0     64.6    64.6     64.6    98.8
+  2025-12-05  1467.32   1472.4    34.4     53.0   188.5    188.5   194.2
+  2026-01-05  1432.98   1440.5    52.1     52.1  -177.9     52.1    81.9
+  2026-02-05  1423.17   1460.1   253.0     97.2    97.2    217.2   276.2
+  2026-03-05  1426.58   1460.8   233.9    276.4   176.8    276.4   287.9
+  2026-07-05  1529.18   1542.1    84.0     84.0    84.0     84.0   109.3
+  2026-08-05  1420.63   1428.4    54.6     54.6    54.6     71.8    99.8
+  2026-09-05  1346.48   1355.4    65.9     63.3  -393.5     63.3    90.2
+  2026-10-05  1344.64   1342.6   -15.5      8.7    53.5     53.5    63.9
+  2026-11-05  1333.41   1340.1    49.7     17.1    17.1     17.1    62.6
+
+==============================================================================
+LUMP-SUM WHAT IF: actual lump sum vs equal monthly installments
+(Yahoo rates, before platform spread; positive difference = the lump sum was cheaper)
+
+Lump sum due 2024-12-05: paid at 1,372.08 KRW per USD
+
+  4 equal installments, due 2024-11-05, 2024-12-05, 2025-01-05, 2025-02-05
+    strategy for each installment                 avg rate  lump cheaper by (bps)
+    Optimal pay-or-wait (DP)                       1412.14                  283.7
+    Pay when first lock expires                    1405.34                  236.7
+    Keep rolling, pay on due date                  1421.61                  348.4
+    Pay immediately                                1411.79                  281.3
+    Pay on due date (benchmark)                    1426.37                  380.6
+    Best rate at check times (no-expiry bound)     1399.70                  197.3
+    Installment detail (optimal strategy): Nov 05 1,371.46; Dec 05 1,390.38; Jan 05 1,436.45; Feb 05 1,450.28
+
+  5 equal installments, due 2024-11-05, 2024-12-05, 2025-01-05, 2025-02-05, 2025-03-05
+    strategy for each installment                 avg rate  lump cheaper by (bps)
+    Optimal pay-or-wait (DP)                       1415.24                  304.9
+    Pay when first lock expires                    1413.37                  292.2
+    Keep rolling, pay on due date                  1425.02                  371.5
+    Pay immediately                                1419.22                  332.2
+    Pay on due date (benchmark)                    1431.66                  416.2
+    Best rate at check times (no-expiry bound)     1405.28                  236.3
+    Installment detail (optimal strategy): Nov 05 1,371.46; Dec 05 1,390.38; Jan 05 1,436.45; Feb 05 1,450.28; Mar 05 1,427.61

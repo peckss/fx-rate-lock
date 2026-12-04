@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------------
+# Private: my payment records and the outputs that contain payment amounts
+# ---------------------------------------------------------------------------
+tuition_payments.csv
+my_payments_monthly.csv
+my_payments_results.txt
+
+# ---------------------------------------------------------------------------
+# Raw Yahoo Finance data: regenerate with `python3 download_usdkrw.py`
+# (Yahoo's terms restrict redistributing its data)
+# ---------------------------------------------------------------------------
+usdkrw_hourly.csv
+usdkrw_daily.csv
+
+# ---------------------------------------------------------------------------
+# Python and OS clutter
+# ---------------------------------------------------------------------------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

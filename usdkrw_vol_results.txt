@@ -1,0 +1,50 @@
+estimate_vol.py results, run 2026-12-03 21:43
+usdkrw_daily.csv: 5,968 days, 2003-11-30 -> 2026-12-02
+
+Annualized volatility
+  window          close-to-close  Parkinson (H/L)
+  last 1 year              10.4%            10.9%
+  last 2 years             10.4%            11.5%
+  last 5 years             10.0%            10.6%
+  all data                 13.6%            40.3%
+
+By calendar year (close-to-close)
+  2003    7.8%   (23 days)
+  2004   13.8%   (260 days)
+  2005   14.4%   (259 days)
+  2006   17.3%   (261 days)
+  2007   14.1%   (258 days)
+  2008   30.6%   (242 days)
+  2009   18.7%   (261 days)
+  2010   16.5%   (260 days)
+  2011   14.0%   (259 days)
+  2012   16.5%   (261 days)
+  2013   16.8%   (260 days)
+  2014   10.7%   (261 days)
+  2015    8.8%   (261 days)
+  2016   10.6%   (260 days)
+  2017    8.2%   (259 days)
+  2018    8.5%   (261 days)
+  2019    6.2%   (260 days)
+  2020    8.1%   (262 days)
+  2021    7.4%   (260 days)
+  2022   11.2%   (260 days)
+  2023    9.8%   (261 days)
+  2024    8.3%   (261 days)
+  2025   10.2%   (257 days)
+  2026   10.6%   (240 days)
+
+Biggest daily moves (check these are real, not bad data)
+  2008-10-29  -10.12%
+  2008-10-15  +8.68%
+  2008-10-21  +7.96%
+  2008-08-25  +7.48%
+  2008-10-12  -6.67%
+  2009-01-01  +6.43%
+  2008-09-15  +5.42%
+  2008-10-09  -5.39%
+
+saved usdkrw_vol.png
+
+To use in the model:  Params(sigma=0.104)
+saved usdkrw_vol_results.txt
